@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Supuestos de esta demo — Fast Tax · Demo DVAS</title>
+  <meta name="description" content="Demo interna: supuestos y decisiones técnicas declaradas de la demo Fast Tax.">
+  <link rel="preload" href="/assets/fonts/InstrumentSerif-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/InstrumentSerif-400i.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/PublicSans-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/PublicSans-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/IBMPlexMono-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="demo-banner" role="note">Demo interna — no publicada · placeholders [DEFINIR] pendientes</div>
+
+  <header class="site-header">
+    <div class="inner">
+      <a class="brand" href="/">
+        <span class="brand-name">Fast Tax &amp; Accounting Solutions</span>
+        <span class="brand-sub">99 Wall Street · Suite 2515 · New York, NY</span>
+      </a>
+      <nav class="site-nav" aria-label="Secciones">
+        <a href="/#diagnostico">Diagnóstico</a>
+        <a href="/#paquete">Full Service</a>
+        <a href="/#proceso">Proceso</a>
+        <a href="/#piloto">Prueba piloto</a>
+        <span class="lang-note" aria-label="Sitio bilingüe">ES · EN</span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="section" aria-labelledby="t-sup">
+      <a class="volver" href="/">← Volver a la propuesta</a>
+      <span class="eyebrow">Transparencia</span>
+      <h2 id="t-sup">Supuestos de esta demo</h2>
+      <p class="lede">Todo lo que esta demo asume, verifica o decide está declarado aquí. Lo que no está verificado, se dice. Es el mismo estándar de honestidad que DVAS propone para el trabajo con la firma.</p>
+
+      <div class="supuestos-list">
+
+        <div class="supuesto">
+          <span class="tag tag-verificado">VERIFICADO</span>
+          <p>Datos públicos de la firma usados en la demo: nombre "Fast Tax &amp; Accounting Solutions", dirección 99 Wall Street Suite 2515 NYC, servicios (tax prep, bookkeeping, tax resolution, ITIN/CAA) y stack visible (TaxDome, QuickBooks, Calendly).</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-prohibido">PROHIBIDO</span>
+          <p>Cero PII, EIN, PTIN, precios reales, teléfonos o emails reales de DVAS o de la firma. Los placeholders [EMAIL-DVAS], [TEL-DVAS] y [DEFINIR] son deliberados y se llenan antes de cualquier publicación. El banner "Demo interna" permanece en todas las vistas.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-asumido">ASUMIDO</span>
+          <p>Composición del Full Service Package: WISP + compliance (IRS Pub. 4557 / FTC Safeguards Rule), hardening del stack existente con MFA, intake bilingüe automatizado, plan de respuesta a incidentes, capacitación y acompañamiento continuo. El alcance fino de cada entregable está [DEFINIR] con la firma.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-asumido">ASUMIDO</span>
+          <p>Los precios permanecen [DEFINIR]: la demo presenta la estructura de la oferta, no números. Un placeholder deliberado protege la conversación comercial; un número inventado la destruye.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-asumido">ASUMIDO</span>
+          <p>Contenido en español primario; términos técnicos del oficio (WISP, compliance, intake, MFA) se mantienen en inglés. La versión EN completa del sitio es trabajo posterior.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-asumido">ASUMIDO</span>
+          <p>Hosting temporal en subdominio gratuito *.vercel.app. Sin dominio custom, sin analytics, sin formularios que envíen datos, sin backend: todo es estático y client-side.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-decision">DECISIÓN TÉCNICA</span>
+          <p>El HTML base de diseño referenciado en el encargo original no llegó al repositorio, así que DVAS autoró el diseño desde cero siguiendo el sistema declarado: paleta verde tinta #0B3D2E / latón #A9812F / papel #F6F5F0, tipografías Instrument Serif + Public Sans + IBM Plex Mono, y el ledger de entregables animado como elemento distintivo.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-decision">DECISIÓN TÉCNICA</span>
+          <p>Sitio estático en HTML/CSS/JS vanilla, sin frameworks ni build step. Menos piezas móviles = menos riesgo en una demo en vivo.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-decision">DECISIÓN TÉCNICA</span>
+          <p>Tipografías self-hosted (WOFF2, subset latin, ~150 KB total) en lugar de CDN de Google Fonts: la demo no depende de conexiones externas en runtime.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-decision">DECISIÓN TÉCNICA</span>
+          <p>El latón #A9812F se usa puro en elementos grandes y decorativos; para texto pequeño se usa la variante oscura #7A5D1E, que cumple contraste AA sobre papel #F6F5F0.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-decision">DECISIÓN TÉCNICA</span>
+          <p>El contenido del panel adversarial se autoró una sola vez y se duplicó estáticamente en el drawer de la portada y en la página /adversarial (sin fetch en runtime): el drawer abre instantáneo aun sin red. La animación del ledger respeta prefers-reduced-motion y se muestra estática cuando el sistema lo pide.</p>
+        </div>
+
+        <div class="supuesto">
+          <span class="tag tag-asumido">ASUMIDO</span>
+          <p>Las afirmaciones regulatorias del panel adversarial (obligatoriedad del WISP bajo la FTC Safeguards Rule, pregunta de data security en la renovación del PTIN, notificación de brechas ≥500 personas en 30 días vigente desde 2024) reflejan el estado público conocido de la norma; se verifican con fuentes primarias antes de publicar el sitio real.</p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p class="contacto">Del Villar AI Solutions LLC · [EMAIL-DVAS] · [TEL-DVAS]</p>
+      <p>Propuesta preparada para Fast Tax &amp; Accounting Solutions · 99 Wall Street, Suite 2515, NYC</p>
+    </div>
+    <div>
+      <p><a href="/adversarial">Panel adversarial</a></p>
+      <p>Demo interna — no publicada.</p>
+    </div>
+  </footer>
+
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
