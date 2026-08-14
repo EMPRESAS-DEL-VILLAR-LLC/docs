@@ -1,0 +1,7 @@
+{
+  "name": "fasttax-demo",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
